@@ -1,0 +1,20 @@
+<table>
+    <thead>
+        <tr>
+            <th>Фамилия</th>
+            <th>Имя</th>
+            <th>Отчество</th>
+            <th>Телефон</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#each phonebook}}
+        <tr>
+            <td><a href="/Update?id={{this.id}}" class="{{#if ../disabled}}disabled{{/if}}">{{this.surname}}</a></td>
+            <td><a href="/Update?id={{this.id}}" class="{{#if ../disabled}}disabled{{/if}}">{{this.name}}</a></td>
+            <td><a href="/Update?id={{this.id}}" class="{{#if ../disabled}}disabled{{/if}}">{{this.patronymic}}</a></td>
+            <td><a href="/Update?id={{this.id}}" class="{{#if ../disabled}}disabled{{/if}}">{{this.phone}}</a></td>
+        </tr>
+        {{/each}}
+    </tbody>
+</table>

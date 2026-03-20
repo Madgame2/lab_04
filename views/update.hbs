@@ -1,0 +1,26 @@
+<h1>Изменение записи</h1>
+
+{{> phonebookRows phonebook=phonebook disabled=true}}
+
+<form action="/Update" method="POST" id="updateForm">
+    <input type="hidden" name="id" value="{{record.id}}">
+    <div>
+        <label>Фамилия:</label>
+        <input type="text" name="surname" value="{{record.surname}}" required>
+    </div>
+    <div>
+        <label>Имя:</label>
+        <input type="text" name="name" value="{{record.name}}" required>
+    </div>
+    <div>
+        <label>Отчество:</label>
+        <input type="text" name="patronymic" value="{{record.patronymic}}">
+    </div>
+    <div>
+        <label>Телефон:</label>
+        <input type="text" name="phone" value="{{record.phone}}" required>
+    </div>
+    <button type="submit">Изменить</button>
+    <button type="submit" formaction="/Delete" formmethod="POST" id="deleteBtn">Удалить</button>
+    {{{cancelButton "Отказаться"}}}
+</form>
